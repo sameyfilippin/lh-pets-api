@@ -1,0 +1,36 @@
+﻿@host = http://localhost:5106
+
+GET {{host}}/api/clientes
+
+###
+
+POST {{host}}/api/clientes
+Content-Type: application/json
+
+{
+  "nome": "Cliente Teste",
+  "cpf": "00000000000",
+  "email": "cliente@exemplo.com"
+}
+
+###
+
+GET {{host}}/api/pets
+
+###
+
+POST {{host}}/api/pets
+Content-Type: application/json
+
+{
+  "nome": "Apolo",
+  "especie": "Canina",
+  "raca": "Sem raca definida",
+  "clienteId": 1
+}
+
+###
+
+GET {{host}}/api/pets/cliente/1
+
+###
