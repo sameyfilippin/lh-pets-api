@@ -70,7 +70,3 @@ Nao e necessario instalar um banco de dados.
 
 Foram realizados testes de cadastro, consulta,
 relacionamento, filtragem e rejeicao de dados invalidos.
-
-Projeto academico desenvolvido com apoio do ChatGPT
-na implementacao e no aprendizado dos conceitos.
-Testes executados localmente pelo estudante.
